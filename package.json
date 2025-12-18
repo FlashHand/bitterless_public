@@ -1,0 +1,11 @@
+{
+  "name": "bitterless",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:FlashHand/bitterless.git",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "play-sound": "^1.1.6"
+  }
+}
